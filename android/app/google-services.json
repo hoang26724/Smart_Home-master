@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "17102951019",
+    "project_id": "homee-9b676",
+    "storage_bucket": "homee-9b676.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17102951019:android:d06ae679949acb0111d72e",
+        "android_client_info": {
+          "package_name": "com.example.smarthome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM8Lum54hDTYNYmilhpdnZb0rt3eSNQZg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
